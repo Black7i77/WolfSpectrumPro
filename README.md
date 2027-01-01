@@ -61,3 +61,9 @@ bash build.sh
 ```
 
 Use a fresh test key only. The build script uses a public test password. Do not use for a production signing key. A differently signed APK requires uninstalling the previous build first.
+
+## Licence
+
+Copyright © 2027 Scott Pollock (Black7i77).
+
+The [Wolf Spectrum Pro Non-Commercial Licence 1.0](LICENSE) allows personal and educational use for non-commercial purposes. Keep the licence and attribution when sharing covered code, and mark any changes. Commercial use requires prior written permission. See the licence for the scope of APK use and exclusions for branding, artwork and third-party materials.
